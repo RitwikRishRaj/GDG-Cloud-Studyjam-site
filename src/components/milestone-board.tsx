@@ -67,7 +67,7 @@ export function MilestoneStats({ stats }: { stats: MilestoneStats }) {
       label: "Milestone 3",
       requirement: "10 badges",
       count: stats.milestone_3_count,
-      note: "Developer kit with T-shirt",
+      note: "Developer kit",
       color: "three",
     },
   ] as const;
