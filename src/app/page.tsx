@@ -40,7 +40,7 @@ export default async function HomePage() {
                 <span>LEARN.</span><span>BUILD.</span><span>EARN.</span>
               </div>
             </div>
-            <p className="study-lead">Do free, hands-on Google Cloud labs on Google Skills. <strong>5 skill badges</strong> get you a Google Cloud water bottle. <strong>10</strong> unlock an exclusive developer kit with a T-shirt. Every badge also goes on your resume and LinkedIn.</p>
+            <p className="study-lead">Do free, hands-on Google Cloud labs on Google Skills. <strong>5 skill badges</strong> get you a Google Cloud water bottle. <strong>10</strong> unlock an exclusive developer kit. Every badge also goes on your resume and LinkedIn.</p>
             <div className="study-actions">
               <div className="study-cta-block">
                 <div className="study-notice"><span className="study-bang" aria-hidden="true">!</span><p><strong>Follow the provided curriculum</strong> and complete the <strong>designated skill badges</strong> to stay on track with the programme.</p></div>
